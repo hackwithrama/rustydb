@@ -6,7 +6,7 @@ fn main() -> io::Result<()> {
 
     println!("Before: {:?}", db.get("language"));
 
-    db.put("language", "C++")?;
+    db.put("language", "Rust")?;
 
     println!("After: {:?}", db.get("language"));
 
